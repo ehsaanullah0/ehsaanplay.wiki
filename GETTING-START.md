@@ -1,117 +1,183 @@
 # Getting Started with EHSAAN PLAY
 
-Welcome to **EHSAAN PLAY!**
+Welcome to EHSAAN PLAY!
 
-Whether you're using EHSAAN PLAY for the first time or moving your personal movie collection to a new device, this guide will help you get started.
+EHSAAN PLAY is a local-first personal media library designed to help you discover, organize, manage, and keep track of your favourite movies and television series.
 
-EHSAAN PLAY is a local-first personal media library that lets you discover, organize, rate, and keep track of movies and television series.
+This guide introduces the application, explains how to get started, and walks you through its basic functionality.
+
+---
 
 ## 1. Access EHSAAN PLAY
 
-There are two ways to get started.
+You can access EHSAAN PLAY through the web application or its Android application.
 
-### Web Application (Recommended)
+### Web Application
 
-The easiest way to start is through the web application.
+The web application is the recommended way to experience EHSAAN PLAY.
 
-**[[OPEN EHSAAN PLAY →](https://ehsaanplay.ai.studio/)](https://ehsaanplay.ai.studio/)**
+Open the application:
 
-Open the application in your browser to access your personal media library.
+https://ehsaanplay.ai.studio/
 
 ### Android Application
 
-You can also download the Android APK from the official GitHub Releases page.
+An Android APK is available through the official GitHub Releases page.
 
-**[[DOWNLOAD ANDROID APK →](https://github.com/ehsaanullah0/ehsaanplay/releases)](https://github.com/ehsaanullah0/ehsaanplay/releases)**
+Download the latest release:
 
-> **Note:** The Android application is currently in beta and may contain bugs. The web application is recommended for a smoother experience.
+https://github.com/ehsaanullah0/ehsaanplay/releases
 
-## 2. Understand the Local-First Approach
+NOTE: The Android application is currently in beta and may contain bugs. The web application is recommended for a smoother experience.
 
-EHSAAN PLAY is designed to work without requiring a traditional user account.
+---
 
-When using the application without cloud synchronization:
+## 2. Understanding the Local-First Approach
 
-- Your personal library works locally on your device.
-- You don't need to register an account.
-- You don't need to connect a cloud database.
-- You can use the application independently of cloud synchronization.
+EHSAAN PLAY follows a local-first architecture.
 
-Cloud synchronization is entirely optional.
+This means you can use the application without creating an account or connecting a cloud database.
 
-## 3. Explore Your Personal Library
+When using the application locally:
 
-Once you've opened EHSAAN PLAY, you can start exploring its media-library experience.
+- Your personal library works on your device.
+- Account registration is not mandatory.
+- Cloud synchronization is optional.
+- You can manage your collection without configuring Supabase.
 
-Here are some of the main capabilities:
+Your personal library does not depend on activating cloud synchronization.
 
-- **Discover Movies & TV Shows:** Explore movie and television information.
-- **Manage Your Library:** Keep your personal media collection organized.
-- **Track Your Watchlist:** Keep track of titles you want to watch.
-- **Manage Favourites:** Maintain a personal collection of favourite titles.
-- **Create Custom Shelves:** Organize titles into your own collections.
-- **Personal Lists:** Create and manage custom media lists.
-- **Ratings & Progress:** Maintain personal ratings and viewing progress.
+---
 
-## 4. Understand Your Data
+## 3. Explore the Application
 
-EHSAAN PLAY separates your personal library information from externally provided movie artwork.
+After opening EHSAAN PLAY, you can explore its media-library features.
 
-Your personal information and library metadata are managed separately from posters and backdrops retrieved through external providers.
+### Discover Movies and TV Shows
 
-This approach helps keep your personal library lightweight without unnecessarily storing large artwork files.
+Explore movie and television information and build your personal collection.
 
-Movie and television information and artwork are provided through external services, including TMDB.
+### Manage Your Library
 
-## 5. Set Up Cloud Synchronization (Optional)
+Keep your movie and television collection organized in one place.
 
-Want to access the same personal library across your laptop, phone, and other devices?
+### Watchlist
 
-You can connect your own Supabase project to enable cloud synchronization.
+Maintain a collection of titles you want to watch later.
 
-The setup involves:
+### Favourites
 
-1. Creating your own Supabase project.
-2. Connecting it to EHSAAN PLAY.
-3. Initializing the required database schema.
-4. Verifying the database configuration.
-5. Registering and signing in to your personal account.
+Keep your favourite movies and television titles together.
 
-**[[OPEN THE COMPLETE CLOUD SYNC ACTIVATION GUIDE →](https://github.com/ehsaanullah0/ehsaanplay/blob/main/CLOUD_SYNC_ACTIVATION_GUIDE.md)](https://github.com/ehsaanullah0/ehsaanplay/blob/main/CLOUD_SYNC_ACTIVATION_GUIDE.md)**
+### Custom Shelves
 
-> Cloud synchronization is optional. You can continue using EHSAAN PLAY locally without completing this setup.
+Create personalized shelves to organize your media collection according to your preferences.
 
-## 6. Keep Your Application Updated
+### Personal Lists
 
-EHSAAN PLAY receives improvements, bug fixes, and new features through its releases.
+Create and manage custom lists for different categories and interests.
 
-To check for updates:
+### Ratings and Viewing Progress
 
-1. Visit the official GitHub Releases page.
-2. Open the latest available release.
-3. Review its release notes.
-4. Download the appropriate application package if required.
+Maintain personal ratings and track your viewing progress.
 
-**[[VIEW ALL RELEASES →](https://github.com/ehsaanullah0/ehsaanplay/releases)](https://github.com/ehsaanullah0/ehsaanplay/releases)**
+---
+
+## 4. Understanding Your Data
+
+EHSAAN PLAY separates personal library information from externally provided movie artwork.
+
+Your library metadata is managed separately from posters and backdrops retrieved through external services.
+
+This approach helps keep your personal collection lightweight without unnecessarily storing large artwork files.
+
+Movie and television information and artwork are provided through third-party services, including TMDB.
+
+---
+
+## 5. Optional Cloud Synchronization
+
+Want to access your personal library across multiple devices?
+
+EHSAAN PLAY supports optional cloud synchronization through your own Supabase project.
+
+With cloud synchronization, you can connect multiple devices to the same personal database and account.
+
+### What You Need
+
+- A Supabase account.
+- Your own Supabase project.
+- Supabase Project URL.
+- Supabase Publishable Key.
+- A configured EHSAAN PLAY database.
+- A registered account for authentication.
+
+### Activation Process
+
+1. Create a Supabase project.
+2. Connect your project to EHSAAN PLAY.
+3. Configure the required database schema.
+4. Verify the database configuration.
+5. Register your personal account.
+6. Sign in to activate synchronization.
+
+For detailed instructions, follow the Cloud Sync Activation Guide:
+
+https://github.com/ehsaanullah0/ehsaanplay/blob/main/CLOUD_SYNC_ACTIVATION_GUIDE.md
+
+IMPORTANT: Cloud synchronization is optional. You can continue using EHSAAN PLAY without completing this process.
+
+---
+
+## 6. Updating EHSAAN PLAY
+
+To get the latest improvements, bug fixes, and features, periodically check the official GitHub Releases page.
+
+Official releases:
+
+https://github.com/ehsaanullah0/ehsaanplay/releases
+
+Before updating, review the release notes to understand the changes included in the new version.
+
+---
 
 ## 7. Need Help?
 
-If you encounter a problem while using EHSAAN PLAY, you can use the following resources:
+If you encounter a problem while using EHSAAN PLAY, you can use the following resources.
 
-- **Bug Reports:** [[Open a GitHub Issue](https://github.com/ehsaanullah0/ehsaanplay/issues)](https://github.com/ehsaanullah0/ehsaanplay/issues)
-- **Source Code:** [[Explore the Repository](https://github.com/ehsaanullah0/ehsaanplay)](https://github.com/ehsaanullah0/ehsaanplay)
-- **Cloud Sync Problems:** [[Read the Sync Guide](https://github.com/ehsaanullah0/ehsaanplay/blob/main/CLOUD_SYNC_ACTIVATION_GUIDE.md)](https://github.com/ehsaanullah0/ehsaanplay/blob/main/CLOUD_SYNC_ACTIVATION_GUIDE.md)
+### Bug Reports
 
-When reporting a bug, include a description of the problem, the affected application section, screenshots where possible, and whether the issue occurs consistently.
+Report application bugs and unexpected behaviour:
+
+https://github.com/ehsaanullah0/ehsaanplay/issues
+
+### Source Code
+
+Explore the project's source code and development:
+
+https://github.com/ehsaanullah0/ehsaanplay
+
+### Cloud Synchronization
+
+Find setup instructions and solutions for synchronization problems:
+
+https://github.com/ehsaanullah0/ehsaanplay/blob/main/CLOUD_SYNC_ACTIVATION_GUIDE.md
+
+When reporting a bug, please include:
+
+- The affected section of the application.
+- A clear description of the problem.
+- Screenshots, if available.
+- Whether the problem occurs consistently.
 
 ---
 
 ## You're Ready!
 
-You're now ready to start building and managing your personal media library with EHSAAN PLAY.
+You are now ready to explore EHSAAN PLAY and start building your personal media library.
 
 No mandatory account. No required cloud subscription. Just your personal library, organized your way.
 
 **EHSAAN PLAY**
 
-*Your watchlist. Your taste. Your space.*
+Your watchlist. Your taste. Your space.
